@@ -1,0 +1,16 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      [
+        'build',
+        '-t',
+        '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/campuscrew:$BUILD_ID',
+        '.',
+      ]
+images:
+  - '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/campuscrew:$BUILD_ID'
+substitutions:
+  _REGION: asia-northeast3
+  _REPOSITORY: campuscrew
+options:
+  logging: CLOUD_LOGGING_ONLY

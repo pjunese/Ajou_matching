@@ -1,0 +1,19 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.data/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.DS_Store
+work/
+.tools/
+.gcloud/
+secrets/
+client_secret_*.json
+application_default_credentials.json
+
+# Local operations records
+/docs/security-review.md
+/docs/dns-before-resend-transfer-20260928.md

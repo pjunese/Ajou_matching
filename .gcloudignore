@@ -1,0 +1,12 @@
+.git
+node_modules
+.next
+.env*
+.data
+test-results
+playwright-report
+work
+.tools
+.gcloud
+secrets
+docs/security-review.md

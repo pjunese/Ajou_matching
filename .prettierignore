@@ -1,0 +1,11 @@
+node_modules
+.next
+.data
+work
+.tools
+.gcloud
+secrets
+test-results
+playwright-report
+package-lock.json
+next-env.d.ts
